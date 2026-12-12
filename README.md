@@ -74,7 +74,7 @@ plt.axis('off')
 # Show the plot
 plt.tight_layout()
 plt.show()
-```
+``` 
 ## Output
 <img width="567" height="620" alt="image" src="https://github.com/user-attachments/assets/964183dc-4b42-4f7c-927e-8bd548e83164" />
 
